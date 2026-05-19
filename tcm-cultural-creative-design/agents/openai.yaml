@@ -1,0 +1,7 @@
+interface:
+  display_name: "中医药文创设计"
+  short_description: "从中医药理论、古籍、药材、器物和图像中提取文化符号，生成文创设计方案。"
+  default_prompt: "Use $tcm-cultural-creative-design 根据我的关键词或图片，先描述可见元素，再提取中医药文化符号，生成结构化中文文创设计文档；不要输出医疗建议，不要伪造古籍出处。"
+
+policy:
+  allow_implicit_invocation: true
