@@ -1,0 +1,34 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*apikey*
+*api-key*
+*secret*
+*token*
+
+# Local archives and generated bundles
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Local scratch / inspection folders
+_inspect_*/
+tools/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependency folders
+node_modules/
+__pycache__/
+.venv/
+venv/
