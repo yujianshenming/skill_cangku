@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repair Codex Bundled Plugins"
+  short_description: "Restore missing bundled control plugins"
+  default_prompt: "Use $repair-codex-bundled-plugins to restore Browser, Chrome, and Computer Use after a Codex update."
