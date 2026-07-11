@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Resource Link Finder"
+  short_description: "Find matching AI resources and direct purchase links"
+  default_prompt: "Use $find-ai-resource-links to search current sources, compare matching AI resources, and return the best verified direct purchase links."
