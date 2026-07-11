@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polymas Claude Gateway"
+  short_description: "适配企业 OpenAI 网关到 Claude 工具调用"
+  default_prompt: "Use $polymas-claude-gateway to connect a company OpenAI-compatible API to Claude with verified tool mapping."

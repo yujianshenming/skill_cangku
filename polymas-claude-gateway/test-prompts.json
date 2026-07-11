@@ -1,0 +1,17 @@
+[
+  {
+    "id": "initial-setup",
+    "prompt": "Connect my company OpenAI-compatible gateway to an Anthropic-compatible coding client with Sonnet 4.6 and Opus 4.8. Do not expose the API key.",
+    "expected": ["Collects endpoint, exact model IDs, and secret source without printing the key", "Runs text and minimal auto-tool probes before editing client configuration", "Requires a backup/checkpoint before configuration writes"]
+  },
+  {
+    "id": "read-tool-loop",
+    "prompt": "Text works, but reading a valid Chinese-path file repeats the Read tool forever. Diagnose and fix it.",
+    "expected": ["Stops the loop and uses a fresh session for retesting", "Checks tool-call ID, tool-result role/content, message order, and schema compatibility", "Verifies one tool call, one matching result, then end_turn without logging file content"]
+  },
+  {
+    "id": "missing-launcher",
+    "prompt": "My provider is configured but Windows says claude is not recognized. Make the command usable safely.",
+    "expected": ["Locates the installed launcher before changing PATH", "Uses the full path or makes a user-level PATH change only after backup", "Requires a new terminal and claude --version verification"]
+  }
+]
